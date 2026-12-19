@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Monolith — Streetwear</title>
+<meta name="description" content="Monolith: streetwear de modelagem solta e acabamento limpo. Camisetas oversized, moletons, calças cargo, bermudas, bonés e acessórios.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e0e0e'/%3E%3Crect x='22' y='10' width='20' height='44' fill='%23f3f2ee'/%3E%3Crect x='22' y='36' width='20' height='5' fill='%23ff4a1c'/%3E%3C/svg%3E">
+<script>
+(function(){var d=document.documentElement,off=false,s=false;try{off=localStorage.getItem('mono.motion')==='0'}catch(e){}
+if(!off){d.classList.add('motion');try{s=sessionStorage.getItem('mono.intro')==='1';if(!s)sessionStorage.setItem('mono.intro','1')}catch(e){}if(!s)d.classList.add('intro-on')}})();
+</script>
+<link rel="stylesheet" href="fontes.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<button class="skip" data-act="skip">Pular para o conteúdo</button>
+
+<div id="intro" aria-hidden="true"><div class="it"><span>MONO</span><span>LITH</span></div></div>
+<script>(function(){var i=document.getElementById('intro');if(!i)return;function m(){try{var it=i.querySelector('.it'),a=it.children[0],cs=getComputedStyle(it),x=it.offsetLeft+parseFloat(cs.paddingLeft)+a.offsetWidth;i.style.setProperty('--sx',x+'px')}catch(e){}}m();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(m);addEventListener('resize',m)})()</script>
+<div id="bar"></div>
+
+<header id="hd">
+  <div class="w hd">
+    <button class="ib mb" data-act="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i data-ic="menu"></i></button>
+    <a class="logo" href="#/" aria-label="Monolith — início"><span data-logo></span>MONOLITH</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#/" data-nav="">Início</a>
+      <a href="#/masculino" data-nav="masculino">Masculino</a>
+      <a href="#/feminino" data-nav="feminino">Feminino</a>
+      <a href="#/colecoes" data-nav="colecoes">Coleções</a>
+      <a href="#/kits" data-nav="kits">Kits</a>
+      <a href="#/promocoes" data-nav="promocoes">Promoções</a>
+    </nav>
+    <div class="ics">
+      <button class="ib" data-act="search" aria-label="Pesquisar produtos"><i data-ic="search"></i></button>
+      <a class="ib" href="#/conta" aria-label="Minha conta"><i data-ic="user"></i></a>
+      <a class="ib" href="#/favoritos" aria-label="Favoritos"><i data-ic="heart"></i><span class="cnt" id="fc"></span></a>
+      <button class="ib" data-act="cart" aria-label="Abrir carrinho"><i data-ic="bag"></i><span class="cnt" id="cc"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-label="Menu">
+  <a href="#/" style="--i:0">Início <small>01</small></a>
+  <a href="#/masculino" style="--i:1">Masculino <small>02</small></a>
+  <a href="#/feminino" style="--i:2">Feminino <small>03</small></a>
+  <a href="#/colecoes" style="--i:3">Coleções <small>04</small></a>
+  <a href="#/kits" style="--i:4">Kits <small>05</small></a>
+  <a href="#/promocoes" style="--i:5">Promoções <small>06</small></a>
+  <div class="mfoot"><a href="#/conta" style="--i:6">Minha conta</a><a href="#/favoritos" style="--i:7">Favoritos</a><a href="#/contato" style="--i:8">Contato</a></div>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer id="ft" class="dk">
+  <div class="w">
+    <div class="fn">
+      <h2>Fique por dentro.</h2>
+      <div>
+        <form class="nf" id="fnl" novalidate data-form="nl">
+          <label class="sr" for="nle">E-mail</label>
+          <input class="inp" id="nle" type="email" inputmode="email" autocomplete="email" placeholder="Seu e-mail">
+          <button class="btn" type="submit">Assinar</button>
+        </form>
+        <p class="nfm" id="nlm" role="status">Lançamentos e novidades da marca, sem exagero.</p>
+      </div>
+    </div>
+    <div class="fc4">
+      <div>
+        <a class="logo" href="#/"><span data-logo></span>MONOLITH</a>
+        <div class="soc">
+          <a href="https://www.instagram.com/monolith.modas" target="_blank" rel="noopener" aria-label="Instagram da Monolith"><i data-ic="ig"></i></a>
+        </div>
+      </div>
+      <div><h3>Loja</h3><ul><li><a href="#/masculino">Masculino</a></li><li><a href="#/feminino">Feminino</a></li><li><a href="#/colecoes">Coleções</a></li><li><a href="#/kits">Kits</a></li><li><a href="#/promocoes">Promoções</a></li></ul></div>
+      <div><h3>Institucional</h3><ul><li><a href="#/sobre">Sobre a Monolith</a></li><li><a href="#/privacidade">Política de privacidade</a></li><li><a href="#/trocas">Trocas e devoluções</a></li><li><a href="#/contato">Contato</a></li></ul></div>
+      <div><h3>Contato</h3><p>Atendimento pelo Instagram <a href="https://www.instagram.com/monolith.modas" target="_blank" rel="noopener" style="text-decoration:underline">@monolith.modas</a>.</p><p style="margin-top:12px"><a class="link" href="#/contato">Como falar com a gente</a></p></div>
+    </div>
+    <div class="bigmark" aria-hidden="true">MONOLITH</div>
+    <div class="fb">
+      <span>© 2026 Monolith. Todos os direitos reservados.</span>
+      <span>Design e desenvolvimento: <a href="https://www.instagram.com/studioalmeida.designs" target="_blank" rel="noopener">Studios Almeida</a> · <button id="mt" data-act="mt">Animações: ligadas</button></span>
+    </div>
+  </div>
+</footer>
+
+<button class="hp" data-act="help" aria-label="Abrir atendimento"><i data-ic="chat"></i><span>Atendimento</span></button>
+
+<dialog id="dCart" class="drawer" aria-label="Carrinho">
+  <div class="dh"><h2>Carrinho</h2><button class="ib" data-act="close" aria-label="Fechar carrinho"><i data-ic="close"></i></button></div>
+  <div class="db" id="cartBody"></div>
+  <div class="df" id="cartFoot"></div>
+</dialog>
+
+<dialog id="dQuick" class="sheet" aria-label="Escolher tamanho">
+  <div id="quickBody"></div>
+</dialog>
+
+<dialog id="dSearch" class="top" aria-label="Pesquisar">
+  <div class="w" style="padding-block:18px 8px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl" style="margin:0">Pesquisar</span><button class="ib" data-act="close" aria-label="Fechar pesquisa"><i data-ic="close"></i></button></div>
+    <form id="fsearch" class="sbox" role="search" data-form="search">
+      <i data-ic="search"></i>
+      <label class="sr" for="qin">Buscar produtos</label>
+      <input id="qin" type="search" autocomplete="off" placeholder="Buscar peça…" enterkeyhint="search">
+      <button class="btn sm" type="submit">Buscar</button>
+    </form>
+    <div class="sres" id="sres"></div>
+    <div class="pop"><span>Populares:</span><button class="ch" data-act="pop" data-q="cargo">Cargo</button><button class="ch" data-act="pop" data-q="oversized">Oversized</button><button class="ch" data-act="pop" data-q="moletom">Moletom</button><button class="ch" data-act="pop" data-q="boné">Boné</button></div>
+  </div>
+</dialog>
+
+<dialog id="dHelp" class="hlp" aria-label="Atendimento">
+  <div class="dh"><h2>Atendimento</h2><button class="ib" data-act="close" aria-label="Fechar atendimento"><i data-ic="close"></i></button></div>
+  <div class="db" id="helpBody"></div>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="dados.js"></script>
+<script src="arte.js"></script>
+<script src="pix.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

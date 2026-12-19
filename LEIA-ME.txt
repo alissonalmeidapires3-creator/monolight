@@ -1,0 +1,19 @@
+MONOLITH - site estatico
+
+COMO PUBLICAR (celular): suba TODOS estes arquivos na raiz de um repositorio do GitHub
+e conecte no Netlify (Add new project > Import from GitHub). Nao precisa de build nem de chave.
+
+FOTOS: os arquivos .webp (nome-f = frente, nome-b = costas, capa.webp = foto da home) ficam na mesma pasta.
+Para trocar uma foto, suba a nova com o MESMO nome. Nomes e precos: edite dados.js.
+
+PIX: ja esta com a sua chave em dados.js (linha pix: {...}). Confira nome e cidade.
+CUPONS, FRETE e MEDIDAS: tambem em dados.js (cupons, frete, medidas).
+
+AVISO DE PEDIDO NO CELULAR (e-mail):
+1. Crie conta gratis em resend.com USANDO alissonalmeidapires3@gmail.com e gere uma API Key.
+2. No Netlify: Project configuration > Environment variables > crie RESEND_API_KEY com a chave. Faca um novo deploy.
+3. No GitHub, o arquivo precisa ficar em netlify/functions/pedido.mjs e o netlify.toml na raiz
+   (para criar a pasta pelo celular: Add file > Create new file e digite netlify/functions/pedido.mjs).
+NUNCA coloque senha ou chave dentro dos arquivos do site.
+
+Marca e produtos ficticios. Nenhum formulario envia dados.
